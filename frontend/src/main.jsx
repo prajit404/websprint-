@@ -65,7 +65,7 @@ function App() {
     <aside className={`sidebar ${menuOpen ? 'open' : ''}`}>
       <div className="brand"><div className="brand-mark">✦</div><div><strong>ReliefHub</strong><span>Community response network</span></div></div>
       <div className="workspace-label">WORKSPACE</div>
-      <nav>{nav.map(item => <button key={item.label} className={active === item.label ? 'nav-item active' : 'nav-item'} onClick={() => { setActive(item.label); setMenuOpen(false); }}><span>{item.icon}</span>{item.label}{item.label === 'Road hazards' && <b>3</b>}</button>)}</nav>
+      <nav>{nav.map(item => <button key={item.label} className={active === item.label ? 'nav-item active' : 'nav-item'} onClick={() => { setActive(item.label); setMenuOpen(false); }}><span>{item.icon}</span>{item.label}</button>)}</nav>
       <div className="sidebar-bottom"><div className="sos-card"><span className="sos-icon">!</span><div><strong>Emergency help</strong><small>Report an urgent incident</small></div><button onClick={() => showToast('Emergency response team notified')}>→</button></div><div className="user-mini"><div className="avatar">AR</div><div><strong>Alex Roberts</strong><small>Super administrator</small></div><span>•••</span></div></div>
     </aside>
     <main className="main-content">
